@@ -17,7 +17,7 @@
 
 <br/>
 
-[English](#introduction) | [中文](#项目简介)
+[English](README_EN.md) | 中文
 
 </div>
 
@@ -239,36 +239,6 @@ WebSocket 推送的数据格式：
 - [系统架构与技术路径](backend/ARCHITECTURE.md)
 - [部署指南](backend/DEPLOYMENT.md)
 - [WebSocket 配置说明](backend/WEBSOCKET_SETUP.md)
-
----
-
-## Introduction
-
-PRP is a **hardware-software integrated** real-time physiological data visualization platform. It leverages WebSocket for real-time sensor data acquisition, pushing, and visualization. The system supports real-time monitoring of Heart Rate and EMG (Electromyography) data, suitable for health monitoring and sports analysis scenarios.
-
-### Key Features
-
-- **Real-time Data Push** — Millisecond-level data transmission via WebSocket at 10Hz
-- **Multi-dimensional Visualization** — Heart rate curves, EMG waveforms, body heatmaps
-- **User Management** — Full CRUD operations for user accounts
-- **Historical Reports** — Data retrospective and trend analysis
-- **Cross-platform** — Built with UniApp, supports H5, Mini Programs, and Native Apps
-
----
-
-## Contributing
-
-1. Fork this repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-## License
-
-This project is licensed under the Apache-2.0 License - see the [LICENSE](backend/LICENSE.txt) file for details.
 
 ---
 
