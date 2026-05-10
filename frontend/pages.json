@@ -1,0 +1,39 @@
+{
+	"pages": [ 
+		{
+			"path": "pages/index/log_in"
+		},
+		{
+			"path": "pages/mainpage/mainhomepage"
+		},
+		{
+			"path": "pages/index/index"
+		},
+		{
+			"path": "pages/analysepage/analysepage"
+		},
+		{
+			"path": "pages/historicalreport/historicalreport"
+			
+		},
+		{
+			"path": "pages/uermanage/uermanage"
+		},
+		{
+			"path": "pages/uermanage/adduser"
+		},
+		{
+			"path": "pages/uermanage/edituser"
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		    "navigationBarTitleText": "uni-app",
+		    "navigationBarBackgroundColor": "#F8F8F8",
+		   
+		    "navigationStyle": "custom"  
+		
+		
+	},
+	"uniIdRouter": {}
+}

@@ -1,0 +1,19 @@
+# Dependencies
+vendor/
+node_modules/
+
+# Runtime
+backend/runtime/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# UniApp build
+frontend/unpackage/
